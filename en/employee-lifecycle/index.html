@@ -105,11 +105,24 @@ footer{margin:48px 0 36px;font-size:13.5px;color:var(--mute)}
 #loading{padding:30px 0;color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.site{position:relative;z-index:6;background:var(--ink);color:var(--bg)}
+.site .in{max-width:1400px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:14px;min-height:52px;font-size:14px;flex-wrap:wrap}
+.site a{color:inherit;text-decoration:none}
+.site .brand{font-weight:700;font-size:17px;letter-spacing:-.01em;display:inline-flex;align-items:center;gap:8px}
+.site .brand i{display:inline-block;width:14px;height:14px;background:var(--acc);transform:rotate(45deg)}
+.site .crumb{opacity:.75;display:flex;gap:8px;align-items:center}
+.site .crumb a:hover{opacity:1;text-decoration:underline}
+.site .sp{flex:1}
+.site .lk{padding:6px 10px;border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);min-height:34px;display:inline-flex;align-items:center}
+.site .lk:hover{border-color:var(--acc)}
+.site a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.dom{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--acc);border:1.5px solid var(--acc);padding:2px 8px;margin-bottom:10px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
+<div class="site"><div class="in"><a class="brand" href="/en/"><i></i>openretail</a><span class="crumb"><a href="/en/#people">People · Employees</a><span>/</span><span>Employee lifecycle</span></span><span class="sp"></span><a class="lk" href="/employee-lifecycle/" lang="zh-CN">中文</a><a class="lk" href="https://github.com/umeteagroup/openretail">GitHub</a></div></div>
 <div class="wrap">
 <header>
-<p class="note"><a href="https://github.com/umeteagroup/openretail">openretail · GitHub</a> · <a href="/employee-lifecycle/" lang="zh-CN">中文</a></p>
+<span class="dom">People</span>
 <h1>Restaurant Employee Lifecycle Decision Flow</h1>
 <p class="lead">From "the store is short-staffed" to "someone leaves, the data flows back, and we decide whether to hire again": 15 phases. Each phase is a flowchart with yes / no branches. Click any box to see who does it, what to prepare, and the key points and rules.</p>
 <p class="note">Industry-generic edition, set in US chain restaurants. Legal notes are reminders only; rules differ by state and city, so check each against current local law before use.</p>
