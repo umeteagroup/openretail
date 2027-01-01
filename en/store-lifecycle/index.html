@@ -81,7 +81,8 @@ th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-alig
 th{background:var(--tag)}
 td ul{margin:0;padding-left:1em}
 tr.hl td{background:var(--dec)}
-footer{margin:48px 0 36px;font-size:13.5px;color:var(--mute)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin:48px 0 36px;font-size:13.5px;color:var(--mute)}
+footer>div{flex:1 1 300px}.wx{margin:0 0 0 auto;text-align:center;font-size:12px}.wx img{display:block;margin:0 auto 4px;background:#fff}
 
 #intro{margin:26px 0 8px}
 #intro .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:28px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:22px 24px}
@@ -151,7 +152,7 @@ footer{margin:48px 0 36px;font-size:13.5px;color:var(--mute)}
 <div class="why w4"><article><span class="k">Leadership</span><h3>The whole store opening on one map</h3><p>From expansion demand, site selection and lease to opening and review: who owns each part, where the critical path runs, and which calls leadership must make.</p></article><article><span class="k">AI agents</span><h3>Let AI agents understand every step of opening a store</h3><p>Each node has a type, owner, inputs, rules, outputs and an approval flag, so an agent knows what it may do and when it must stop and hand off to a person.</p></article><article><span class="k">Opening teams</span><h3>An onboarding map for a new store opening lead</h3><p>Easy-to-miss items such as lease terms, permit lists, inspections and the TI claim deadline sit on specific boxes.</p></article><article><span class="k">Software teams</span><h3>A task template you can use as requirements</h3><p>27 tasks with durations, dependencies and approval types, ready to model in project management, site selection or store opening software.</p></article></div>
 </section>
 <main id="view"></main>
-<footer>An industry-generic compilation, not based on any specific company's stores, systems or policies; durations are reference values; not legal advice.<br>From <a href="/en/">openretail</a> · Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/umeteagroup/openretail">Source</a></footer>
+<footer><div>An industry-generic compilation, not based on any specific company's stores, systems or policies; durations are reference values; not legal advice.<br>From <a href="/en/">openretail</a> · Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/umeteagroup/openretail">Source</a></div><figure class="wx"><img src="/assets/wechat-qr.png" width="96" height="96" loading="lazy" alt="WeChat QR code: scan to add us"><figcaption>Chat with us on WeChat</figcaption></figure></footer>
 </div>
 
 <script src="/store-lifecycle/flow.en.js"></script>
@@ -314,6 +315,5 @@ route();
 
 }
 </script>
-<script src="/assets/wechat.js" defer></script>
 </body>
 </html>
