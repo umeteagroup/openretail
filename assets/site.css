@@ -6,7 +6,7 @@
  * are also used by inline SVG and by the page scripts, so keep them.
  */
 :root{
-  color-scheme:light dark;
+  color-scheme:light;  /* always light; set data-theme=dark on <html> to opt in to dark */
   --bg:light-dark(#f2f2f7,#000000);            /* page (grouped background) */
   --panel:light-dark(#ffffff,#1c1c1e);         /* cards and cells */
   --ink:light-dark(#000000,#ffffff);           /* label */
