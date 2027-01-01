@@ -6,7 +6,7 @@
 <title>餐饮门店全周期决策流程</title>
 <link rel="alternate" hreflang="en" href="https://open.umetea.ai/en/store-lifecycle/">
 <meta name="description" content="餐饮门店从开店需求、找铺位、签约、设计、报批、施工、开账号、招聘培训到开业和复盘的 15 阶段决策流程图，行业通用版。">
-<link rel="stylesheet" href="/assets/site.css"><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<link rel="stylesheet" href="/assets/site.css?v=2"><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <div class="site"><div class="in"><a class="brand" href="/"><i></i>openretail</a><span class="crumb"><a href="/#place">场 · 门店</a><span>/</span><span>门店全周期</span></span><span class="sp"></span><a class="lk" href="/en/store-lifecycle/" lang="en">English</a><a class="lk" href="https://github.com/umeteagroup/openretail">GitHub</a></div></div>
 <div class="wrap">
@@ -56,7 +56,7 @@ const OKN={lease:'签租约',spend:'花钱',outbound:'对外发送',open_date:'�
 const nodeOf=(p,id)=>p.nodes.find(n=>n[0]===id);
 const xLabel=id=>{const k=id.slice(2),i=idx[k];return i==null?id:`${U.goto} ${i+1} ${P[i].n}`};
 const nameOf=(p,to)=>to.startsWith('x_')?xLabel(to):((nodeOf(p,to)||[])[2]||to);
-const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
+const dark=()=>document.documentElement.dataset.theme==='dark';
 const li=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
 const count=(p,t)=>p.nodes.filter(n=>n[1]===t).length;
 const TPL=window.TPL||[],TT=Object.fromEntries(TPL.map(r=>[r[0],r]));
